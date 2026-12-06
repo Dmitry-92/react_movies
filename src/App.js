@@ -3,6 +3,7 @@ import './App.css';
 import Header from './components/Header';
 import Main from './components/Main';
 import Footer from './components/Footer';
+import MovieList from './components/MovieList';
 
 function App() {
   return (
@@ -10,6 +11,8 @@ function App() {
       <Header />
       <Main />
       <Footer />
+      <Movie />
+      <MovieList />
     </div>
   );
 }
