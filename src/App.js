@@ -4,6 +4,7 @@ import Header from './components/Header';
 import Main from './components/Main';
 import Footer from './components/Footer';
 import MovieList from './components/MovieList';
+import Movie from './components/Movie';
 
 function App() {
   return (
@@ -12,7 +13,7 @@ function App() {
       <Main />
       <Footer />
       <Movie />
-      <MovieList />
+      <MovieList movies={[]} />
     </div>
   );
 }

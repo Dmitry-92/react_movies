@@ -2,7 +2,9 @@ import './Preloader.css';
 
 function Preloader() {
     return (
-        <div class="lds-roller"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
+        <div className='preloader-container'>
+            <div className="lds-roller"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
+        </div>
     )
 }
 export default Preloader;
