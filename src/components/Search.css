@@ -44,5 +44,9 @@
     background-color: white;
     color: #006E81;
     font-weight: bold;
+}
 
+.btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
 }

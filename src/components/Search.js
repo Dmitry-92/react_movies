@@ -90,7 +90,7 @@ class Search extends React.Component {
                     </div>
                     <button className='btn'
                         onClick={this.nextPage}
-                        disabled={this.state.page >= Math.ceil(this.props.totalItems / 10)}>Next</button>
+                        disabled={this.state.page >= totalPages}>Next</button>
                 </div>
             </>
         )
